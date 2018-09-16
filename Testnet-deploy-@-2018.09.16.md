@@ -10,9 +10,15 @@ This is a doc served as our testnet deployment and also our QA process on testne
 # Setup
 
 ## Run
-1. One process running: `parity --chain kovan`
-1. Also another process running operator child chain server: `python -m plasma_cash.child_chain`
-(there was port config on 8546 on my mac for some reason. As a result, changed the port to 8547. Need to change hardcoded port in `plasma_cash/child_chain/__main__.py` and `plasma_cash/dependency_config.py`) Somehow seems like ubuntu environment won't have same problem.
+1. One process for parity node: 
+```
+parity --chain kovan
+```
+1. Another process running operator child chain server: 
+```
+python -m plasma_cash.child_chain
+```
+(there was port conflict on 8546 on my mac for some reason. As a result, changed the port to 8547. Need to change hardcoded port in [plasma_cash/child_chain/__main__.py](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/child_chain/__main__.py#L13) and [plasma_cash/dependency_config.py](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/dependency_config.py#L50-L51)). However, seems like ubuntu environment won't have same problem.
 1. use python ide to run commands directly (like the style in README)
 
 ## Config change
