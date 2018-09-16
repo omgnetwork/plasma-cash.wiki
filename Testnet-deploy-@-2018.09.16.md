@@ -35,6 +35,7 @@ Did a manual QA on testnet. However, we did not test `finalize exit` as that nee
 However, tested all 3 types of challenge. Could check in the [contract event](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785#events). 
 
 PS. The contract deployed to testnet is altered to emit event for all functions.By default, it is showing `hex` in event log, need to change the last one to `Text` to show human readable event log.
+![show readable event log](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/testnet_2018_09_16/show_event_log.png)
 
 ## users
 * operator: 0x3B0884f4E50e9BC2CE9b224aB72feA89a81CDF7c (for convenience, same as userA)
