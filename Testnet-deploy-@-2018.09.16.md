@@ -60,12 +60,15 @@ In explorer, by default, it is showing `hex` in event log, need to change the la
 All three kinds of challenge is tested with the above flow.
 ### Challenge Already spent
 After userA transfer to userB, and userB transfer to userC. UserB try to exit and userC challenge it.
+
 ![challenge already spent](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/testnet_2018_09_16/ChallengeAlreadySpent.png)
 
 ### Challenge Double spent
 Continue with the previous flow, user C transfer back to userA. And then userA try to send to userB and userC, where userB's transaction is earlier then userC's one. UserC try to exit with its transaction. And userB challenged double spent since its tx comes earlier.
+
 ![challenge double spending](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/testnet_2018_09_16/ChallengeDoubleSpending.png)
 
 ### Challenge History
 So from the flow above, userB is the final eligible owner of the coin. After userB start exit with its final transaction, userC tries to do a challenge. Since userB should be able to exit with the coin, userB can successfully respond the challenge.
+
 ![challenge history](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/testnet_2018_09_16/ChallengeHistory.png)
