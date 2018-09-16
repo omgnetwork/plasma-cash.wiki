@@ -41,7 +41,7 @@ db_config = {
 
 # QA
 Did a manual QA on testnet. However, we did not test `finalize exit` as that need to wait 2 weeks.
-However, tested all 3 types of challenge. Could check in the [contract event](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785#events). 
+Tested all 3 types of challenge. Could check in the [contract event](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785#events). 
 
 The contract deployed to testnet is altered to emit event for all functions (see code [here](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/root_chain/contracts/RootChain/RootChain.sol#L16-L23)). 
 In explorer, by default, it is showing `hex` in event log, need to change the last one to `Text` to show human readable event log. (see following image)
@@ -57,7 +57,7 @@ In explorer, by default, it is showing `hex` in event log, need to change the la
 ## flow
 ![plasma test net QA flow](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/testnet_2018_09_16/testnet-flow-2018-09-16.png)
 
-All three kinds of challenge is tested with the above flow.
+All three kinds of challenge is tested within the above flow.
 ### Challenge Already spent
 After userA transfer to userB, and userB transfer to userC. UserB try to exit and userC challenge it.
 
