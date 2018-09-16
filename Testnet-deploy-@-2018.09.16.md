@@ -4,6 +4,8 @@ This is a doc served as our testnet deployment and also our QA process on testne
 * node: parity --chain kovan
 * contract: [0x50e4e9dd51F071D63437c1908e93F2Db58b28785](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785)
 , could check the oldest 16 transactions also the event triggered by the contract
+* db backup for child chain server: [here](https://github.com/omisego/plasma-cash/tree/testnet_2018_09_16/testnet_2018_09_16).
+* code change backup: branch [testnet_2018_09_16](https://github.com/omisego/plasma-cash/tree/testnet_2018_09_16)
 
 # Setup
 
@@ -30,7 +32,9 @@ db_config = {
 
 # QA
 Did a manual QA on testnet. However, we did not test `finalize exit` as that need to wait 2 weeks.
-However, tested all 3 types of challenge. Could check in the [contract event](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785#events). By default, it is showing `hex` in event log, need to change the last one to `Text` to show what that event log is for.
+However, tested all 3 types of challenge. Could check in the [contract event](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785#events). 
+
+PS. The contract deployed to testnet is altered to emit event for all functions.By default, it is showing `hex` in event log, need to change the last one to `Text` to show human readable event log.
 
 ## users
 * operator: 0x3B0884f4E50e9BC2CE9b224aB72feA89a81CDF7c (for convenience, same as userA)
@@ -50,5 +54,4 @@ Continue with the previous flow, user C transfer back to userA. And then userA t
 
 ### Challenge History
 So from the flow above, userB is the final eligible owner of the coin. After userB start exit with its final transaction, userC tries to do a challenge. Since userB should be able to exit with the coin, userB can successfully respond the challenge.
-
 
