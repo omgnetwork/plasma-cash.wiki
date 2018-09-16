@@ -1,4 +1,4 @@
-# Testnet deploy @ 2018.09.16
+# Note
 This is a doc served as our testnet deployment and also our QA process on testnet.
 * Testnet: Kovan
 * node: parity --chain kovan
