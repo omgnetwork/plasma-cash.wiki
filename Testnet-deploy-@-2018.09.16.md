@@ -10,16 +10,16 @@ This is a doc served as our testnet deployment and also our QA process on testne
 # Setup
 
 ## Run
-1. One process for parity node: 
+* One process for parity node: 
 ```
 parity --chain kovan
 ```
-1. Another process running operator child chain server: 
+* Another process running operator child chain server: 
 ```
 python -m plasma_cash.child_chain
 ```
 (there was port conflict on 8546 on my mac for some reason. As a result, changed the port to 8547. Need to change hardcoded port in [plasma_cash/child_chain/__main__.py](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/child_chain/__main__.py#L13) and [plasma_cash/dependency_config.py](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/dependency_config.py#L50-L51)). However, seems like ubuntu environment won't have same problem.
-1. use python ide to run commands directly (like the style in README)
+* use python ide to run commands directly (like the style in README)
 
 ## Config change
 Mainly changes for contract address, also turn on level db instead of default memory db.
@@ -43,7 +43,9 @@ db_config = {
 Did a manual QA on testnet. However, we did not test `finalize exit` as that need to wait 2 weeks.
 However, tested all 3 types of challenge. Could check in the [contract event](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785#events). 
 
-PS. The contract deployed to testnet is altered to emit event for all functions (see code [here](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/root_chain/contracts/RootChain/RootChain.sol#L16-L23)). By default, it is showing `hex` in event log, need to change the last one to `Text` to show human readable event log.
+The contract deployed to testnet is altered to emit event for all functions (see code [here](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/root_chain/contracts/RootChain/RootChain.sol#L16-L23)). 
+In explorer, by default, it is showing `hex` in event log, need to change the last one to `Text` to show human readable event log. (see following image)
+
 ![show readable event log](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/testnet_2018_09_16/show_event_log.png)
 
 ## users
