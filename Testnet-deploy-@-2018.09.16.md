@@ -38,3 +38,6 @@ However, tested all 3 types of challenge. Could check in the [contract event](ht
 * userB: 0xb83e232458A092696bE9717045d9A605FB0FEc2b
 * userC: 0x08d92dcA9038eA9433254996a2D4F08D43BE8227
 
+## flow
+![plasma test net QA flow](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/testnet_2018_09_16/testnet-flow-2018-09-16.png)
+
