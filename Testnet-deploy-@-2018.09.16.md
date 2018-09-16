@@ -22,8 +22,9 @@ python -m plasma_cash.child_chain
 1. use python ide to run commands directly (like the style in README)
 
 ## Config change
-[config.py](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/config.py)
 Mainly changes for contract address, also turn on level db instead of default memory db.
+
+see final change here: [config.py](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/config.py)
 
 ```python
 plasma_config = dict(
