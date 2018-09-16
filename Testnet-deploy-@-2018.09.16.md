@@ -4,7 +4,7 @@ This is a doc served as our testnet deployment and also our QA process on testne
 * node: parity --chain kovan
 * contract: [0x50e4e9dd51F071D63437c1908e93F2Db58b28785](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785)
 , could check the oldest 16 transactions also the event triggered by the contract
-* db backup for child chain server: [here](https://github.com/omisego/plasma-cash/tree/testnet_2018_09_16/testnet_2018_09_16).
+* db backup for child chain server: [here](https://github.com/omisego/plasma-cash/tree/testnet_2018_09_16/testnet_2018_09_16). 
 * code change backup: branch [testnet_2018_09_16](https://github.com/omisego/plasma-cash/tree/testnet_2018_09_16)
 
 # Setup
