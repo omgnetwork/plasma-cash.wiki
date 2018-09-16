@@ -34,7 +34,7 @@ db_config = {
 Did a manual QA on testnet. However, we did not test `finalize exit` as that need to wait 2 weeks.
 However, tested all 3 types of challenge. Could check in the [contract event](https://kovan.etherscan.io/address/0x50e4e9dd51F071D63437c1908e93F2Db58b28785#events). 
 
-PS. The contract deployed to testnet is altered to emit event for all functions.By default, it is showing `hex` in event log, need to change the last one to `Text` to show human readable event log.
+PS. The contract deployed to testnet is altered to emit event for all functions (see code [here](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/plasma_cash/root_chain/contracts/RootChain/RootChain.sol#L16-L23)). By default, it is showing `hex` in event log, need to change the last one to `Text` to show human readable event log.
 ![show readable event log](https://github.com/omisego/plasma-cash/blob/testnet_2018_09_16/testnet_2018_09_16/show_event_log.png)
 
 ## users
@@ -55,4 +55,3 @@ Continue with the previous flow, user C transfer back to userA. And then userA t
 
 ### Challenge History
 So from the flow above, userB is the final eligible owner of the coin. After userB start exit with its final transaction, userC tries to do a challenge. Since userB should be able to exit with the coin, userB can successfully respond the challenge.
-
